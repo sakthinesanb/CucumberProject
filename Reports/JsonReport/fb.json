@@ -1,0 +1,1135 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-24T11:38:36.836Z",
+        "before": [
+          {
+            "result": {
+              "duration": 5998899900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "To validate forget password",
+        "description": "",
+        "id": "to-validate-forget-password-functionality;to-validate-forget-password",
+        "after": [
+          {
+            "result": {
+              "duration": 158070500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3956986400,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 75571300,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1791025900,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to click forget password link",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_click_forget_password_link()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 17820600,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to be in the forget password page",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_be_in_the_forget_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 89317700,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to enter invalid mobile number",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_enter_invalid_mobile_number(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "74185296",
+                  "963852741",
+                  "789456123",
+                  "321654987"
+                ]
+              }
+            ],
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:38:49.034Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1171660400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "To validate forget password",
+        "description": "",
+        "id": "to-validate-forget-password-functionality;to-validate-forget-password",
+        "after": [
+          {
+            "result": {
+              "duration": 278163000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2832977800,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 97521100,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1447380500,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "User have to click forget password link",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_click_forget_password_link()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 30806700,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "User have to be in the forget password page",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_be_in_the_forget_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 282725200,
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "User have to enter invalid mobile number twodl",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_enter_invalid_mobile_number_twodl(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Dhoni",
+                  "CSK",
+                  "jersy no 7",
+                  "captain",
+                  "789456123"
+                ]
+              },
+              {
+                "cells": [
+                  "Messi",
+                  "Argentina",
+                  "jersy no 10",
+                  "captain",
+                  "123456789"
+                ]
+              }
+            ],
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:38:55.187Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1274984000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 22,
+        "name": "To validate forget password",
+        "description": "",
+        "id": "to-validate-forget-password-functionality;to-validate-forget-password",
+        "after": [
+          {
+            "result": {
+              "duration": 412176800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3163118000,
+              "status": "passed"
+            },
+            "line": 23,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 70328400,
+              "status": "passed"
+            },
+            "line": 24,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1537686600,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "User have to click forget password link",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_click_forget_password_link()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 40468600,
+              "status": "passed"
+            },
+            "line": 26,
+            "name": "User have to be in the forget password page",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_be_in_the_forget_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 296311000,
+              "status": "passed"
+            },
+            "line": 27,
+            "name": "User have to enter invalid mobile number oneDmap",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_enter_invalid_mobile_number_oneDmap(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Name",
+                  "Tendulkar"
+                ]
+              },
+              {
+                "cells": [
+                  "Type",
+                  "Batsman"
+                ]
+              },
+              {
+                "cells": [
+                  "Avg",
+                  "55.5"
+                ]
+              },
+              {
+                "cells": [
+                  "100s",
+                  "100"
+                ]
+              },
+              {
+                "cells": [
+                  "50s",
+                  "89"
+                ]
+              }
+            ],
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:39:01.991Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1579966500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 34,
+        "name": "To validate forget password",
+        "description": "",
+        "id": "to-validate-forget-password-functionality;to-validate-forget-password",
+        "after": [
+          {
+            "result": {
+              "duration": 486192100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 3166333500,
+              "status": "passed"
+            },
+            "line": 35,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 69989700,
+              "status": "passed"
+            },
+            "line": 36,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1435540000,
+              "status": "passed"
+            },
+            "line": 37,
+            "name": "User have to click forget password link",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_click_forget_password_link()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 28773300,
+              "status": "passed"
+            },
+            "line": 38,
+            "name": "User have to be in the forget password page",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_be_in_the_forget_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 312494200,
+              "status": "passed"
+            },
+            "line": 39,
+            "name": "User have to enter invalid mobile number twoDmap",
+            "match": {
+              "location": "ForgetPasswordSteps.user_have_to_enter_invalid_mobile_number_twoDmap(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Name",
+                  "Team",
+                  "Type",
+                  "location"
+                ]
+              },
+              {
+                "cells": [
+                  "dhoni",
+                  "CSK",
+                  "captain",
+                  "Jharkand"
+                ]
+              },
+              {
+                "cells": [
+                  "aswin",
+                  "mumbai",
+                  "bowler",
+                  "chennai"
+                ]
+              },
+              {
+                "cells": [
+                  "sanju",
+                  "rajasthan",
+                  "captain",
+                  "kerala"
+                ]
+              }
+            ],
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression"
+          }
+        ]
+      }
+    ],
+    "name": "To validate forget password functionality",
+    "description": "",
+    "id": "to-validate-forget-password-functionality",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFiles/ForgetPasswordFb.feature",
+    "tags": [
+      {
+        "name": "@regression",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-09-24T11:39:09.083Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1207331500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "To validate login using valid email and invalid password",
+        "description": "",
+        "id": "to-validate-login-functionality-in-facebook;to-validate-login-using-valid-email-and-invalid-password;;2",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: Session ID is null. Using WebDriver after calling quit()?\nBuild info: version: \u00274.30.0\u0027, revision: \u0027509c7f17cc*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002723.0.2\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [null, close {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\imsan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57388}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57388/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:176)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:418)\r\n\tat org.helper.BaseClass.closeBrowser(BaseClass.java:208)\r\n\tat org.steps.Hooks.afterclass(Hooks.java:16)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 16364000,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3406167600,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 98677300,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 382759000,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to enter \"qwerty\" and \"78964666\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"qwerty\"",
+                  "offset": 19
+                },
+                {
+                  "val": "\"78964666\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginSteps.user_have_to_enter_and(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 199436900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to click the login button",
+            "match": {
+              "location": "LoginSteps.user_have_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1519824400,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to be in the incorrect password page",
+            "match": {
+              "location": "LoginSteps.user_have_to_be_in_the_incorrect_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 270592100,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User have to close the browser",
+            "match": {
+              "location": "LoginSteps.user_have_to_close_the_browser()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:39:16.215Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1488992700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "To validate login using valid email and invalid password",
+        "description": "",
+        "id": "to-validate-login-functionality-in-facebook;to-validate-login-using-valid-email-and-invalid-password;;3",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: Session ID is null. Using WebDriver after calling quit()?\nBuild info: version: \u00274.30.0\u0027, revision: \u0027509c7f17cc*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002723.0.2\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [null, close {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\imsan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57429}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57429/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:176)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:418)\r\n\tat org.helper.BaseClass.closeBrowser(BaseClass.java:208)\r\n\tat org.steps.Hooks.afterclass(Hooks.java:16)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 1144100,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3185159700,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 113661200,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 418775400,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to enter \"845256\" and \"asdfg@\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"845256\"",
+                  "offset": 19
+                },
+                {
+                  "val": "\"asdfg@\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginSteps.user_have_to_enter_and(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 193724300,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to click the login button",
+            "match": {
+              "location": "LoginSteps.user_have_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 7568591900,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to be in the incorrect password page",
+            "match": {
+              "location": "LoginSteps.user_have_to_be_in_the_incorrect_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 521536200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User have to close the browser",
+            "match": {
+              "location": "LoginSteps.user_have_to_close_the_browser()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:39:29.718Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1549676600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "To validate login using valid email and invalid password",
+        "description": "",
+        "id": "to-validate-login-functionality-in-facebook;to-validate-login-using-valid-email-and-invalid-password;;4",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: Session ID is null. Using WebDriver after calling quit()?\nBuild info: version: \u00274.30.0\u0027, revision: \u0027509c7f17cc*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002723.0.2\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [null, close {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\imsan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57476}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57476/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:176)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:418)\r\n\tat org.helper.BaseClass.closeBrowser(BaseClass.java:208)\r\n\tat org.steps.Hooks.afterclass(Hooks.java:16)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 797600,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3259818700,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 59704900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 243507600,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to enter \"testing@gmail.com\" and \"testing@123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"testing@gmail.com\"",
+                  "offset": 19
+                },
+                {
+                  "val": "\"testing@123\"",
+                  "offset": 43
+                }
+              ],
+              "location": "LoginSteps.user_have_to_enter_and(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 88801100,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to click the login button",
+            "match": {
+              "location": "LoginSteps.user_have_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1720807300,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to be in the incorrect password page",
+            "match": {
+              "location": "LoginSteps.user_have_to_be_in_the_incorrect_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 299245100,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User have to close the browser",
+            "match": {
+              "location": "LoginSteps.user_have_to_close_the_browser()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:39:36.950Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1179806200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 16,
+        "name": "To validate login using valid email and invalid password",
+        "description": "",
+        "id": "to-validate-login-functionality-in-facebook;to-validate-login-using-valid-email-and-invalid-password;;5",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: Session ID is null. Using WebDriver after calling quit()?\nBuild info: version: \u00274.30.0\u0027, revision: \u0027509c7f17cc*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002723.0.2\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [null, close {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\imsan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57514}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57514/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:176)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:418)\r\n\tat org.helper.BaseClass.closeBrowser(BaseClass.java:208)\r\n\tat org.steps.Hooks.afterclass(Hooks.java:16)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 1558800,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 2816778700,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 85455400,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 362414300,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to enter \"asdfgh\" and \"sdfgh\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"asdfgh\"",
+                  "offset": 19
+                },
+                {
+                  "val": "\"sdfgh\"",
+                  "offset": 32
+                }
+              ],
+              "location": "LoginSteps.user_have_to_enter_and(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 213329100,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to click the login button",
+            "match": {
+              "location": "LoginSteps.user_have_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2097781800,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to be in the incorrect password page",
+            "match": {
+              "location": "LoginSteps.user_have_to_be_in_the_incorrect_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 311889500,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User have to close the browser",
+            "match": {
+              "location": "LoginSteps.user_have_to_close_the_browser()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-09-24T11:39:44.030Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1149990300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.beforeclass()"
+            }
+          }
+        ],
+        "line": 17,
+        "name": "To validate login using valid email and invalid password",
+        "description": "",
+        "id": "to-validate-login-functionality-in-facebook;to-validate-login-using-valid-email-and-invalid-password;;6",
+        "after": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: Session ID is null. Using WebDriver after calling quit()?\nBuild info: version: \u00274.30.0\u0027, revision: \u0027509c7f17cc*\u0027\nSystem info: os.name: \u0027Windows 11\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002723.0.2\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [null, close {}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.186, chrome: {chromedriverVersion: 140.0.7339.207 (17230b545fd..., userDataDir: C:\\Users\\imsan\\AppData\\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57556}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57556/devtoo..., se:cdpVersion: 140.0.7339.186, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:176)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:622)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.close(RemoteWebDriver.java:418)\r\n\tat org.helper.BaseClass.closeBrowser(BaseClass.java:208)\r\n\tat org.steps.Hooks.afterclass(Hooks.java:16)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat cucumber.runtime.Utils$1.call(Utils.java:26)\r\n\tat cucumber.runtime.Timeout.timeout(Timeout.java:16)\r\n\tat cucumber.runtime.Utils.invoke(Utils.java:20)\r\n\tat cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:65)\r\n\tat cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)\r\n\tat cucumber.runner.TestStep.executeStep(TestStep.java:65)\r\n\tat cucumber.runner.TestStep.run(TestStep.java:50)\r\n\tat cucumber.runner.TestCase.run(TestCase.java:50)\r\n\tat cucumber.runner.Runner.runPickle(Runner.java:50)\r\n\tat io.cucumber.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:68)\r\n\tat io.cucumber.junit.FeatureRunner.runChild(FeatureRunner.java:23)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:144)\r\n\tat io.cucumber.junit.Cucumber.runChild(Cucumber.java:65)\r\n\tat org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)\r\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)\r\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)\r\n\tat org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)\r\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)\r\n\tat io.cucumber.junit.Cucumber$RunCucumber.evaluate(Cucumber.java:174)\r\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\r\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:363)\r\n\tat org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)\r\n\tat org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)\r\n\tat org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)\r\n",
+              "duration": 873500,
+              "status": "failed"
+            },
+            "match": {
+              "location": "Hooks.afterclass()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 3611557600,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "User have to open facbook url",
+            "match": {
+              "location": "LoginSteps.user_have_to_open_facbook_url()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 110609600,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "User have to maximize the window",
+            "match": {
+              "location": "LoginSteps.user_have_to_maximize_the_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 541911500,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to enter \"selenium@yahoo.com\" and \"selenium@123\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"selenium@yahoo.com\"",
+                  "offset": 19
+                },
+                {
+                  "val": "\"selenium@123\"",
+                  "offset": 44
+                }
+              ],
+              "location": "LoginSteps.user_have_to_enter_and(String,String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 386501700,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "User have to click the login button",
+            "match": {
+              "location": "LoginSteps.user_have_to_click_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 5462538100,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "User have to be in the incorrect password page",
+            "match": {
+              "location": "LoginSteps.user_have_to_be_in_the_incorrect_password_page()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 433930800,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "User have to close the browser",
+            "match": {
+              "location": "LoginSteps.user_have_to_close_the_browser()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      }
+    ],
+    "name": "To validate login functionality in facebook",
+    "description": "",
+    "id": "to-validate-login-functionality-in-facebook",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/FeatureFiles/LoginFb.feature",
+    "tags": [
+      {
+        "name": "@sanity",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
